@@ -3,7 +3,6 @@
 本插件的模板使用了[nunjucks模板引擎](https://mozilla.github.io/nunjucks/templating.html),语法上不懂的可以参考nunjucks语法。
 
 变量结构参考这个思维导图，标注?的都有可能为空：
-：
 ![](https://cdn.jsdelivr.net/gh/zhaohongxuan/picgo@master/20220520192013.png)
 
 默认的模板如下：
